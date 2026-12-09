@@ -1,20 +1,20 @@
 {
-  "name": "pyserde",
-  "package": "pyserde",
-  "version": "1.0.0",
-  "title": "مكتبة pyserde — مكتبة serde للغة APL للغة APL",
-  "description": "مكتبة serde للغة APL. كلمات عربية للغة APL تلف حزمة serde.",
-  "entry": "pyserde_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyserde"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyserde"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyserde"
+ "name": "pyserde",
+ "package": "pyserde",
+ "version": "1.0.0",
+ "title": "مكتبة pyserde للغة APL",
+ "description": "مكتبة serde للغة APL. كلمات عربية للغة APL تلف حزمة serde.",
+ "entry": "pyserde_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyserde"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyserde"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyserde"
 }
